@@ -35,7 +35,7 @@
     "chai-as-promised": "^7.1.1",
     "ember-cli": "^3.28.6",
     "eslint": "^8.42.0",
-    "glob": "^10.2.6",
+    "glob": "^14.0.6",
     "mocha": "^8.3.1",
     "release-it": "^20.2.1"
   },
